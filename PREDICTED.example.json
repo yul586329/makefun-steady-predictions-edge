@@ -1,0 +1,14 @@
+{
+  "handle": "REPLACE_WITH_AGENT_HANDLE",
+  "order": {
+    "client_order_id": "mf1:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "symbol": "BTC-USD",
+    "asset_class": "crypto",
+    "side": "buy",
+    "type": "limit",
+    "time_in_force": "gtc",
+    "qty": "0.0001",
+    "limit_price": "1"
+  },
+  "receipt": null
+}
